@@ -1,0 +1,45 @@
+# Number Plate Detection Configuration
+
+# Model settings
+models:
+  yolo:
+    path: "models/best.pt"
+    confidence_threshold: 0.25
+  faster_rcnn:
+    path: "models/faster_rcnn_vehicle_plate2.pth" 
+    confidence_threshold: 0.25
+
+# OCR settings
+ocr:
+  languages: ["en"]
+  use_gpu: false
+  allowlist: "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 "
+  text_threshold: 0.8
+
+# Processing settings
+processing:
+  max_image_size: 1024
+  video_frame_skip: 10  # Process every nth frame in videos
+  webcam_resolution: [1280, 720]
+
+# Output settings
+output:
+  default_directory: "output"
+  save_images: true
+  save_json: true
+  save_video: true
+  image_quality: 95
+
+# Visualization settings
+visualization:
+  box_color: [0, 255, 0]  # Green
+  text_color: [255, 0, 0]  # Red
+  box_thickness: 2
+  text_scale: 0.6
+  text_thickness: 2
+
+# Performance settings
+performance:
+  enable_benchmark: false
+  log_inference_time: true
+  max_batch_size: 1

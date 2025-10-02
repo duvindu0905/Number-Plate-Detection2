@@ -1,0 +1,19 @@
+{
+  "timestamp": "2025-10-03T04:45:34.438970",
+  "total_detections": 1,
+  "plates_with_text": 1,
+  "results": [
+    {
+      "box": [
+        626,
+        386,
+        856,
+        470
+      ],
+      "detection_confidence": 0.3632049560546875,
+      "plate_text": "IOZZ CBR",
+      "ocr_confidence": 0.7449123707725087,
+      "timestamp": "2025-10-03T04:45:34.435333"
+    }
+  ]
+}
